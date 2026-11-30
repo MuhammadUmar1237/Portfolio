@@ -155,7 +155,7 @@ function Resume({ light }) {
 
 
 const STATS = [
-    { icon: "fa-briefcase", value: "3", label: "Years Experience" },
+    { icon: "fa-briefcase", value: "4", label: "Years Experience" },
     { icon: "fa-thumbs-up", value: "21", label: "Done Projects" },
     { icon: "fa-heart", value: "43", label: "Happy Customers" },
 ];
